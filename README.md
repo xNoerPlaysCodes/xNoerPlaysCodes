@@ -25,22 +25,16 @@ C++ developer specializing in emulators.
     - Fully freestanding
     - No dependencies
 ### SSR
-- ***S***uper ***S***mall ***R***ISC-*ish* architecture.
+- ***S***uper ***S***mall ***R***ISC architecture.
 - Check it out [here](https://github.com/xNoerPlaysCodes/ssr)
 - Some Features:
-    - Made for decoding, and encoding simplicity.
-    - Relatively small program sizes.
-    - CISC with uniform instructions sizes.
-    - Custom Assembler.
+    - TINY Instruction Sizes (16-bits)
     - Custom Emulator.
-    - Hardware Emulation (PLANNED)
-    - Native 32-bit and 64-bit addressing.
-    - Privileged mode execution.
-    - Runtime word size switching via software.
-    - Custom OS (PLANNED)
-    - Easy-to-understand assembly.
-    - MIPS-inspired Function Calling Convention.
-    - And much more...
+    - TINY program sizes.
+    - Inspired by x86 and MIPS.
+    - Potential for MASSIVE OoO Execution.
+    - Privileged and unprivileged execution.
+    - Easy to understand assembly.
 ## Contributions
 - [aristocratos/btop](https://github.com/aristocratos/btop) — I:[#1354](https://github.com/aristocratos/btop/issues/1354), PR:[#1784](https://github.com/aristocratos/btop/pull/1784), I:[#1430](https://github.com/aristocratos/btop/issues/1430)
 - [cppdiscord/bot](https://github.com/cppdiscord/bot) — PR:[#27](https://github.com/cppdiscord/bot/pull/27)
