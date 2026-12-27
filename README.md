@@ -29,12 +29,14 @@ C++ developer specializing in emulators.
 - Check it out [here](https://github.com/xNoerPlaysCodes/ssr)
 - Some Features:
     - TINY Instruction Sizes (16-bits)
+    - 32-bit CPU.
+    - Privileged levels.
+    - Around 70 instructions.
     - Custom Emulator.
-    - TINY program sizes.
-    - Inspired by x86 and MIPS.
-    - Potential for MASSIVE OoO Execution.
-    - Privileged and unprivileged execution.
+    - Custom Assembler **WITH** basic optimizations.
     - Easy to understand assembly.
+    - Extremely Compact
+    - Potential for MASSIVE OoO execution if implemented in hardware.
 ## Contributions
 - [aristocratos/btop](https://github.com/aristocratos/btop) — I:[#1354](https://github.com/aristocratos/btop/issues/1354), PR:[#1784](https://github.com/aristocratos/btop/pull/1784), I:[#1430](https://github.com/aristocratos/btop/issues/1430)
 - [cppdiscord/bot](https://github.com/cppdiscord/bot) — PR:[#27](https://github.com/cppdiscord/bot/pull/27)
