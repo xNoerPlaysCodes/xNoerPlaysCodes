@@ -37,6 +37,17 @@ C++ developer specializing in emulators.
     - Easy to understand assembly.
     - Extremely Compact
     - Potential for MASSIVE OoO execution if implemented in hardware.
+### Iris
+- Cross-platform OpenGL/ES game engine with Windows, macOS, Linux and Android support.
+- Check it out [here](https://github.com/xNoerPlaysCodes/Iris)
+- Some Features:
+    - Cross-Platform
+    - Highly portable
+    - Simple API
+    - Easy error propagation
+    - Performant Engine
+    - Lua Scripting
+    - Modern C++23 codebase
 ## Contributions
 - [aristocratos/btop](https://github.com/aristocratos/btop) — I:[#1354](https://github.com/aristocratos/btop/issues/1354), PR:[#1784](https://github.com/aristocratos/btop/pull/1784), I:[#1430](https://github.com/aristocratos/btop/issues/1430)
 - [cppdiscord/bot](https://github.com/cppdiscord/bot) — PR:[#27](https://github.com/cppdiscord/bot/pull/27)
